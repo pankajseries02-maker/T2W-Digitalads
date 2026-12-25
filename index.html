@@ -1,106 +1,974 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Basic -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Free Market Education – Start Today</title>
-  <meta name="description" content="100% free stock market education. Learn chart reading, technical analysis, and risk management. No buy/sell tips. For learning purpose only.">
-  <link rel="canonical" href="https://example.com/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>TRADE2WIN Community // Official Terminal</title>
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
 
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1663969651258564');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1663969651258564&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-  <!-- Favicons (optional) -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Free Market Education – Start Today">
-  <meta property="og:description" content="Learn charts & risk management. No buy/sell tips. 100% educational.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://example.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?q=80&w=1600&auto=format&fit=crop">
-
-  <!-- Minimal CSS (inline for speed) -->
   <style>
-    :root{
-      --bg1:#0c0c1d;
-      --bg2:#1a1a2b;
-      --brand: #ffcc00;
-      --brand-2:#00f0ff;
-      --text:#ffffff;
-      --muted:#b5b5c3;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url('https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?q=80&w=1600&auto=format&fit=crop') no-repeat center/cover fixed;
-      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
-      min-height:100vh;
+
+    :root {
+      --bg: #03070b;
+      --card-bg: rgba(9, 16, 24, 0.78);
+      --emerald: #00f5a0;
+      --cyan: #00d9f5;
+      --gold: #fbbf24;
+      --text: #f8fafc;
+      --muted: #94a3b8;
     }
-    .container{
-      max-width:520px; margin:0 auto; padding:24px 18px; text-align:center; min-height:100vh; display:flex; flex-direction:column; justify-content:center;
-      backdrop-filter: saturate(130%);
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 14px 72px;
+      overflow-x: hidden;
+      position: relative;
     }
-    .badge{display:inline-block; font-size:.78rem; padding:6px 10px; border:1px solid #2a2a3a; border-radius:999px; color:#d6eaff; background:rgba(0,240,255,.08); margin-bottom:14px}
-    h1{font-size:1.9rem; line-height:1.2; margin:6px 0 10px; background:linear-gradient(90deg,var(--brand-2),var(--brand)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-    .sub{font-size:1rem; color:var(--muted); margin:0 auto 16px; max-width:36ch}
-    .pill{
-      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; background:rgba(0,255,153,.07); border:1px dashed rgba(0,255,153,.35); color:#d8ffe9; font-size:.9rem; margin:6px 0 18px;
+
+    /* Subtle Animated Background Grid */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 245, 160, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 245, 160, 0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at 50% 45%, black 25%, transparent 75%);
+      -webkit-mask-image: radial-gradient(circle at 50% 45%, black 25%, transparent 75%);
+      pointer-events: none;
+      z-index: 0;
     }
-    ul.bullets{list-style:none; padding:0; margin:0 0 18px}
-    ul.bullets li{margin:8px 0; color:#e9eef9}
-    .cta{
-      display:inline-block; text-decoration:none; background:var(--brand); color:#041b14; padding:14px 18px; font-weight:700; border-radius:12px; box-shadow:0 0 0 0 rgba(0,255,153,.6); transform:translateZ(0);
-      transition:transform .15s ease;
-      animation:pulse 1.6s infinite;
+
+    /* Ambient Floating Glow Orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: 0.45;
+      pointer-events: none;
+      z-index: 0;
+      animation: floatOrb 12s ease-in-out infinite alternate;
     }
-    .cta:active{transform:scale(.98)}
-    @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(0,255,153,.55)}
-      70%{box-shadow:0 0 0 20px rgba(0,255,153,0)}
-      100%{box-shadow:0 0 0 0 rgba(0,255,153,0)}
+
+    .orb-1 {
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, var(--emerald), transparent 70%);
+      top: -60px;
+      left: -60px;
     }
-    .fineprint{font-size:.86rem; color:var(--muted); margin:18px auto 0; max-width:44ch}
-    .disclaimer{font-size:.78rem; color:#9aa4b2; margin:18px auto 0; max-width:50ch}
-    .safe{display:flex; align-items:center; justify-content:center; gap:8px; margin-top:14px; color:#a1ffd6; font-size:.9rem}
-    .shield{width:18px; height:18px; display:inline-block; border-radius:4px; background:linear-gradient(135deg,#0df,#0f9)}
-    footer{opacity:.8; margin-top:22px; font-size:.78rem; color:#9aa4b2}
+
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, var(--cyan), transparent 70%);
+      bottom: -80px;
+      right: -70px;
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, var(--gold), transparent 70%);
+      top: 40%;
+      right: 10%;
+      opacity: 0.16;
+      animation-duration: 16s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(28px, 22px) scale(1.08); }
+      100% { transform: translate(-20px, 34px) scale(0.95); }
+    }
+
+    /* Rotating Conic Border Wrapper */
+    .card-frame {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 408px;
+      padding: 1.5px;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow:
+        0 30px 90px rgba(0, 0, 0, 0.85),
+        0 0 50px rgba(0, 245, 160, 0.12);
+      animation: riseIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .card-frame::before {
+      content: "";
+      position: absolute;
+      inset: -60%;
+      background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        rgba(0, 245, 160, 0.85) 50deg,
+        rgba(0, 217, 245, 0.7) 100deg,
+        transparent 160deg,
+        transparent 220deg,
+        rgba(251, 191, 36, 0.65) 280deg,
+        transparent 340deg
+      );
+      animation: borderSpin 6s linear infinite;
+    }
+
+    @keyframes borderSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes riseIn {
+      from { opacity: 0; transform: translateY(24px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Main Glass Card */
+    .hud-shell {
+      position: relative;
+      z-index: 1;
+      background: var(--card-bg);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-radius: 24.5px;
+      padding: 20px 18px 18px;
+      overflow: hidden;
+    }
+
+    /* Top Status Bar */
+    .sys-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      background: rgba(0, 245, 160, 0.1);
+      border: 1px solid rgba(0, 245, 160, 0.28);
+      padding: 5px 10px;
+      border-radius: 999px;
+      box-shadow: 0 0 18px rgba(0, 245, 160, 0.12);
+    }
+
+    .signal-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulseDot 1.6s ease-in-out infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.45; }
+    }
+
+    .sys-tag {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.3);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .avatar-stage {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-glow {
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 245, 160, 0.45), rgba(0, 217, 245, 0.18), transparent 70%);
+      filter: blur(12px);
+      animation: haloPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes haloPulse {
+      0%, 100% { transform: scale(0.95); opacity: 0.7; }
+      50% { transform: scale(1.1); opacity: 1; }
+    }
+
+    .avatar-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      border-top-color: var(--emerald);
+      border-right-color: var(--cyan);
+      border-bottom-color: var(--gold);
+      animation: spin 5.5s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .avatar-img {
+      position: relative;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: #0d1520;
+      border: 3px solid #060b11;
+      box-shadow: 0 0 26px rgba(0, 245, 160, 0.25);
+    }
+
+    .verified-chip {
+      position: absolute;
+      bottom: 4px;
+      right: 5px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--emerald), var(--cyan));
+      color: #03100d;
+      border: 2.5px solid #060b11;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(0, 245, 160, 0.6);
+    }
+
+    .hero-title {
+      font-size: 1.52rem;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      background: linear-gradient(100deg, #ffffff 10%, #a7f3d0 45%, #38bdf8 90%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.15;
+    }
+
+    .hero-subname {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
+    }
+
+    .hero-desc {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.48;
+      padding: 0 6px;
+    }
+
+    /* Animated Feature Cards */
+    .modules {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .mod-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 13px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      animation: slideFade 0.5s ease both;
+    }
+
+    .mod-row:nth-child(1) { animation-delay: 0.12s; }
+    .mod-row:nth-child(2) { animation-delay: 0.22s; }
+    .mod-row:nth-child(3) { animation-delay: 0.32s; }
+
+    @keyframes slideFade {
+      from { opacity: 0; transform: translateX(-14px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .mod-row:hover {
+      transform: translateX(3px);
+      border-color: rgba(0, 245, 160, 0.38);
+      box-shadow: 0 6px 20px rgba(0, 245, 160, 0.08);
+    }
+
+    .mod-row.gold:hover {
+      border-color: rgba(251, 191, 36, 0.4);
+      box-shadow: 0 6px 20px rgba(251, 191, 36, 0.08);
+    }
+
+    .mod-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+
+    .mod-idx {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 900;
+      color: var(--emerald);
+      background: rgba(0, 245, 160, 0.12);
+      border: 1px solid rgba(0, 245, 160, 0.25);
+    }
+
+    .mod-row.gold .mod-idx {
+      color: var(--gold);
+      background: rgba(251, 191, 36, 0.12);
+      border-color: rgba(251, 191, 36, 0.25);
+    }
+
+    .mod-status {
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--emerald);
+      opacity: 0.85;
+    }
+
+    .mod-row.gold .mod-status {
+      color: var(--gold);
+    }
+
+    /* Security Gate */
+    .sec-gate {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 14px;
+      border-radius: 14px;
+      background: rgba(0, 245, 160, 0.045);
+      border: 1px solid rgba(0, 245, 160, 0.26);
+      cursor: pointer;
+      user-select: none;
+      margin-bottom: 13px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sec-gate:hover {
+      background: rgba(0, 245, 160, 0.09);
+      border-color: rgba(0, 245, 160, 0.5);
+    }
+
+    .sec-gate.verified {
+      border-color: var(--emerald);
+      background: rgba(0, 245, 160, 0.14);
+      box-shadow: 0 0 24px rgba(0, 245, 160, 0.18), inset 0 0 14px rgba(0, 245, 160, 0.12);
+    }
+
+    .sec-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .sec-box {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid var(--emerald);
+      background: #04090e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .sec-gate.verified .sec-box {
+      background: linear-gradient(135deg, var(--emerald), var(--cyan));
+      border-color: transparent;
+      box-shadow: 0 0 14px rgba(0, 245, 160, 0.65);
+    }
+
+    .sec-check {
+      width: 13px;
+      height: 13px;
+      color: #03100d;
+      opacity: 0;
+      transform: scale(0.35);
+      transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .sec-gate.verified .sec-check {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .sec-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .sec-badge {
+      font-size: 9px;
+      font-weight: 800;
+      color: var(--emerald);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(0, 245, 160, 0.1);
+    }
+
+    /* High-End Shimmer CTA Button */
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      border: none;
+      border-radius: 15px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.96rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.25s ease, background 0.3s ease;
+    }
+
+    .cta-btn.locked {
+      background: rgba(30, 41, 59, 0.85);
+      color: #64748b;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .cta-btn.unlocked {
+      color: #02120e;
+      background: linear-gradient(95deg, #00f5a0 0%, #00d9f5 100%);
+      box-shadow:
+        0 0 28px rgba(0, 245, 160, 0.55),
+        0 0 60px rgba(0, 217, 245, 0.28);
+      animation: ctaGlow 2.2s ease-in-out infinite;
+    }
+
+    .cta-btn.unlocked::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(
+        115deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+      );
+      animation: shimmerSweep 2.6s ease-in-out infinite;
+    }
+
+    @keyframes shimmerSweep {
+      0% { left: -80%; }
+      55%, 100% { left: 140%; }
+    }
+
+    @keyframes ctaGlow {
+      0%, 100% {
+        box-shadow: 0 0 22px rgba(0, 245, 160, 0.45), 0 0 45px rgba(0, 217, 245, 0.22);
+      }
+      50% {
+        box-shadow: 0 0 36px rgba(0, 245, 160, 0.8), 0 0 70px rgba(0, 217, 245, 0.42);
+      }
+    }
+
+    .cta-btn:active {
+      transform: scale(0.97);
+    }
+
+    .verify-error {
+      display: none;
+      text-align: center;
+      font-size: 11px;
+      color: var(--gold);
+      margin-top: 9px;
+      font-weight: 700;
+    }
+
+    .footer-meta {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+
+    .disclaimer {
+      margin-top: 13px;
+      padding-top: 11px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.09);
+      font-size: 8.8px;
+      line-height: 1.48;
+      color: #64748b;
+      text-align: center;
+    }
+
+    .disclaimer p + p {
+      margin-top: 4px;
+    }
+
+    .hp-trap {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Floating Promo Button */
+    .promo-fab {
+      position: fixed;
+      right: 14px;
+      bottom: 14px;
+      z-index: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(9, 16, 24, 0.9);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-radius: 999px;
+      color: #f8fafc;
+      padding: 8px 13px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7), 0 0 18px rgba(251, 191, 36, 0.14);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .promo-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 24px rgba(251, 191, 36, 0.28);
+    }
+
+    .promo-dot {
+      width: 6.5px;
+      height: 6.5px;
+      background: var(--gold);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--gold);
+      animation: pulseDot 1.4s infinite;
+    }
+
+    .promo-fab .highlight {
+      color: var(--gold);
+    }
+
+    /* Promo Modal */
+    .promo-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(2, 6, 10, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .promo-overlay.active {
+      display: flex;
+      animation: fadeOverlay 0.2s ease;
+    }
+
+    @keyframes fadeOverlay {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .promo-modal {
+      width: 100%;
+      max-width: 332px;
+      background: linear-gradient(165deg, rgba(14, 22, 34, 0.96), rgba(6, 10, 16, 0.98));
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-radius: 22px;
+      padding: 24px 18px 18px;
+      position: relative;
+      text-align: center;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9), 0 0 40px rgba(251, 191, 36, 0.14);
+    }
+
+    .promo-close {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .promo-tag {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 11px;
+    }
+
+    .promo-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 7px;
+    }
+
+    .promo-desc {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .promo-tg-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      border-radius: 13px;
+      padding: 13px 16px;
+      font-size: 0.9rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #140d00;
+      background: linear-gradient(95deg, #fbbf24, #fde047);
+      box-shadow: 0 0 24px rgba(251, 191, 36, 0.4);
+    }
   </style>
 </head>
 <body>
-  <main class="container">
-    <span class="badge">100% Educational • Policy Safe</span>
-    <h1>Free Market Education – Start Today</h1>
-    <p class="sub">Understand charts & risk before trading</p>
 
-    <div class="pill">🚫 No Buy/Sell Tips • ✅ For Learning Purpose Only</div>
+  <!-- Ambient Glow Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
 
-    <ul class="bullets" aria-label="What you'll learn">
-      <li>• Chart basics & risk rules (no return promises)</li>
-      <li>• How to read trends without speculation</li>
-      <li>• Market discipline & common mistakes</li>
-    </ul>
+  <div class="card-frame">
+    <main class="hud-shell">
+      <input type="text" id="bot_trap" class="hp-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
-    <!-- CTA goes to a page-specific bridge -->
-    <a class="cta" href="bridge-lp80.html" rel="nofollow">Start Learning</a>
+      <!-- Top Status -->
+      <div class="sys-bar">
+        <div class="live-pill">
+          <span class="signal-dot"></span>
+          <span>Channel: Active</span>
+        </div>
+        <span class="sys-tag">Free Access</span>
+      </div>
 
-    <div class="safe"><span class="shield" aria-hidden="true"></span> Ad Policy Friendly Content</div>
+      <!-- Center Hero Profile -->
+      <div class="hero">
+        <div class="avatar-stage">
+          <div class="avatar-glow"></div>
+          <div class="avatar-ring"></div>
+          <img
+            src="Gujrati.jpeg"
+            alt="TRADE2WIN Community"
+            class="avatar-img"
+            loading="eager"
+            decoding="async"
+            onerror="this.onerror=null; this.src='https://placehold.co/200x200/091018/00f5a0?text=T2W';"
+          />
+          <span class="verified-chip" title="Verified Channel">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </div>
+        <h1 class="hero-title">TRADE2WIN Community</h1>
+        <span class="hero-subname">✦ Official Community ✦</span>
+        <p class="hero-desc">High-precision market insights, price action breakdowns &amp; disciplined risk management updates on Telegram.</p>
+      </div>
 
-    <p class="fineprint">We focus on concepts & frameworks suitable for beginners.</p>
-    <p class="disclaimer"><em>This website is for educational purposes only. We do not provide investment, trading, or financial advice.</em></p>
+      <!-- Feature Modules -->
+      <div class="modules">
+        <div class="mod-row">
+          <div class="mod-left">
+            <span class="mod-idx">01</span>
+            <span>Daily Market Analysis</span>
+          </div>
+          <span class="mod-status">Live</span>
+        </div>
+        <div class="mod-row gold">
+          <div class="mod-left">
+            <span class="mod-idx">02</span>
+            <span>Price Action &amp; Chart Learning</span>
+          </div>
+          <span class="mod-status">Core</span>
+        </div>
+        <div class="mod-row">
+          <div class="mod-left">
+            <span class="mod-idx">03</span>
+            <span>Risk Management Insights</span>
+          </div>
+          <span class="mod-status">Pro</span>
+        </div>
+      </div>
 
-    <footer>© <span id="y"></span> Market Basics Learning Hub</footer>
-  </main>
+      <!-- Anti-Bot Gate -->
+      <div id="humanCheck" class="sec-gate" role="checkbox" aria-checked="false" tabindex="0">
+        <div class="sec-left">
+          <div class="sec-box">
+            <svg class="sec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <span id="humanLabel" class="sec-label">Verify you are human</span>
+        </div>
+        <span class="sec-badge">Anti-Bot</span>
+      </div>
+
+      <!-- Shimmer Join CTA -->
+      <button id="joinTgBtn" type="button" class="cta-btn locked">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+        </svg>
+        <span id="btnText">Unlock Telegram Link</span>
+      </button>
+      <div id="verifyError" class="verify-error">Tick the verification box above first.</div>
+
+      <div class="footer-meta">
+        <span>Encrypted Link</span>
+        <span>•</span>
+        <span>Instant Approval</span>
+        <span>•</span>
+        <span>Telegram</span>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disclaimer">
+        <p><strong>Disclaimer:</strong> Strictly for educational &amp; informational purposes only. We are not SEBI registered advisors and do not provide buy/sell recommendations or guaranteed returns.</p>
+        <p>This site is not a part of the Facebook&trade; website or Facebook&trade; Inc., and is NOT endorsed by Facebook&trade; in any way.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Floating Promo Badge -->
+  <button type="button" id="openPromoBtn" class="promo-fab" aria-haspopup="dialog" aria-controls="promoModal">
+    <span class="promo-dot"></span>
+    <span>Ads by <span class="highlight">Digital Ads Experts</span></span>
+  </button>
+
+  <!-- Promo Modal -->
+  <div id="promoModal" class="promo-overlay" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+    <div class="promo-modal">
+      <button type="button" id="closePromoBtn" class="promo-close" aria-label="Close popup">&times;</button>
+      <div class="promo-tag">Promoted</div>
+      <h2 id="promoTitle" class="promo-title">Digital Ads Experts</h2>
+      <p class="promo-desc">Grow your Telegram channel, generate high-converting leads &amp; scale your business with expert Meta &amp; Google Ads campaigns.</p>
+      <a href="https://t.me/+gJjF1IpPGOAxN2Y9" target="_blank" rel="noopener noreferrer" class="promo-tg-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+        </svg>
+        <span>Join Digital Ads Experts</span>
+      </a>
+    </div>
+  </div>
 
   <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
+    (function () {
+      const pageLoadTime = Date.now();
+      const MIN_DWELL_MS = 900;
+      const encodedLink = "aHR0cHM6Ly90Lm1lLyszQV9Hdk15RHpoRTRPRFps"; // https://t.me/+3A_GvMyDzhE4ODZl
+
+      const checkBox = document.getElementById("humanCheck");
+      const humanLabel = document.getElementById("humanLabel");
+      const joinBtn = document.getElementById("joinTgBtn");
+      const btnText = document.getElementById("btnText");
+      const errorMsg = document.getElementById("verifyError");
+      const botTrap = document.getElementById("bot_trap");
+
+      let isVerified = false;
+      let hasPointerMoved = false;
+
+      ["mousemove", "touchstart", "pointerdown"].forEach(function (evt) {
+        window.addEventListener(evt, function () {
+          hasPointerMoved = true;
+        }, { once: true, passive: true });
+      });
+
+      function isBotEnvironment(e) {
+        if (botTrap && botTrap.value !== "") return true;
+        if (navigator.webdriver) return true;
+        if (!e || !e.isTrusted) return true;
+        return false;
+      }
+
+      checkBox.addEventListener("click", function (e) {
+        if (isBotEnvironment(e)) return;
+        if (Date.now() - pageLoadTime < MIN_DWELL_MS && !hasPointerMoved) {
+          errorMsg.textContent = "Please wait a moment and try again.";
+          errorMsg.style.display = "block";
+          return;
+        }
+
+        isVerified = true;
+        checkBox.classList.add("verified");
+        checkBox.setAttribute("aria-checked", "true");
+        humanLabel.textContent = "Access Verified ✓";
+        errorMsg.style.display = "none";
+
+        joinBtn.classList.remove("locked");
+        joinBtn.classList.add("unlocked");
+        btnText.innerHTML = "JOIN Telegram Now &rarr;";
+      });
+
+      checkBox.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          checkBox.click();
+        }
+      });
+
+      joinBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (isBotEnvironment(e)) return;
+
+        if (!isVerified) {
+          errorMsg.textContent = "Tick the verification box above first.";
+          errorMsg.style.display = "block";
+          checkBox.style.borderColor = "#fbbf24";
+          setTimeout(function () {
+            checkBox.style.borderColor = "";
+          }, 1200);
+          return;
+        }
+
+        if (typeof fbq === "function") {
+          fbq("track", "Lead", { content_name: "TRADE2WIN Community Telegram Join" });
+        }
+
+        window.open(atob(encodedLink), "_blank", "noopener,noreferrer");
+      });
+
+      // Promo Modal Logic
+      const openPromoBtn = document.getElementById("openPromoBtn");
+      const closePromoBtn = document.getElementById("closePromoBtn");
+      const promoModal = document.getElementById("promoModal");
+
+      openPromoBtn.addEventListener("click", function () {
+        promoModal.classList.add("active");
+      });
+
+      closePromoBtn.addEventListener("click", function () {
+        promoModal.classList.remove("active");
+      });
+
+      promoModal.addEventListener("click", function (e) {
+        if (e.target === promoModal) {
+          promoModal.classList.remove("active");
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && promoModal.classList.contains("active")) {
+          promoModal.classList.remove("active");
+        }
+      });
+    })();
   </script>
 </body>
 </html>
