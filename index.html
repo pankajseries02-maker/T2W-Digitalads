@@ -6,17 +6,22 @@
 
   <!-- Meta-Safe Educational SEO -->
   <title>TRADE2WIN Community | Market Analysis &amp; Chart Learning</title>
-  <meta name="description" content="Join TRADE2WIN Community on Telegram for educational market structure studies, historical chart analysis, price behavior concepts, and disciplined risk awareness discussions." />
-  <meta name="keywords" content="market education, chart analysis, technical concepts, price behavior, risk awareness, learning community, educational updates" />
+  <meta name="description" content="Join TRADE2WIN Community on Telegram for free educational market structure studies, historical chart breakdowns, price behavior concepts, and disciplined risk awareness." />
+  <meta name="keywords" content="market education, chart analysis, technical concepts, price behavior, risk awareness, learning community, trading psychology" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph (Meta / Social Preview Signals) -->
-  <meta property="og:title" content="TRADE2WIN Community | Educational Market Insights" />
-  <meta property="og:description" content="An educational learning community focused on chart reading, market structure concepts, and disciplined risk awareness." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="TRADE2WIN Community | Free Chart Learning Hub" />
+  <meta property="og:description" content="Educational learning community focused on chart reading, market structure concepts, and disciplined risk awareness." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="T2W.jpeg" />
 
-  <!-- Structured Data (Educational Context) -->
+  <!-- Fast Asset Preloading for Meta In-App Browser -->
+  <link rel="preload" as="image" href="T2W.jpeg" fetchpriority="high" />
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
+  <link rel="dns-prefetch" href="https://t.me" />
+
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,8 +31,6 @@
     "knowsAbout": ["Technical Chart Analysis", "Market Structure", "Risk Awareness", "Financial Literacy"]
   }
   </script>
-
-  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
 
   <!-- Meta Pixel Code -->
   <script>
@@ -40,9 +43,7 @@
   s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '1164294173019854');
-  fbq('track', 'PageView', {
-    content_category: 'Education'
-  });
+  fbq('track', 'PageView', { content_category: 'Education' });
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1164294173019854&ev=PageView&noscript=1"
@@ -60,7 +61,7 @@
 
     :root {
       --bg: #03070b;
-      --card-bg: rgba(9, 16, 24, 0.88);
+      --card-bg: rgba(9, 16, 24, 0.94);
       --emerald: #00f5a0;
       --cyan: #00d9f5;
       --gold: #fbbf24;
@@ -77,9 +78,10 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 18px 14px 72px;
+      padding: 16px 14px 70px;
       overflow-x: hidden;
       position: relative;
+      -webkit-font-smoothing: antialiased;
     }
 
     /* Subtle Background Grid */
@@ -90,19 +92,19 @@
       background-image:
         linear-gradient(rgba(0, 245, 160, 0.03) 1px, transparent 1px),
         linear-gradient(90deg, rgba(0, 245, 160, 0.03) 1px, transparent 1px);
-      background-size: 40px 40px;
-      mask-image: radial-gradient(circle at 50% 45%, black 25%, transparent 75%);
-      -webkit-mask-image: radial-gradient(circle at 50% 45%, black 25%, transparent 75%);
+      background-size: 38px 38px;
+      mask-image: radial-gradient(circle at 50% 45%, black 30%, transparent 78%);
+      -webkit-mask-image: radial-gradient(circle at 50% 45%, black 30%, transparent 78%);
       pointer-events: none;
       z-index: 0;
     }
 
-    /* Lightweight Ambient Glow Orbs */
+    /* GPU-Lightweight Ambient Orbs */
     .orb {
       position: fixed;
       border-radius: 50%;
-      filter: blur(55px);
-      opacity: 0.35;
+      filter: blur(42px);
+      opacity: 0.3;
       pointer-events: none;
       z-index: 0;
       will-change: transform;
@@ -110,25 +112,25 @@
     }
 
     .orb-1 {
-      width: 240px;
-      height: 240px;
+      width: 220px;
+      height: 220px;
       background: radial-gradient(circle, var(--emerald), transparent 70%);
-      top: -60px;
-      left: -60px;
+      top: -50px;
+      left: -50px;
     }
 
     .orb-2 {
-      width: 260px;
-      height: 260px;
+      width: 240px;
+      height: 240px;
       background: radial-gradient(circle, var(--cyan), transparent 70%);
-      bottom: -80px;
-      right: -70px;
+      bottom: -60px;
+      right: -60px;
       animation-delay: -5s;
     }
 
     @keyframes floatOrb {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(22px, 26px) scale(1.06); }
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(18px, 20px, 0) scale(1.05); }
     }
 
     /* Rotating Conic Border Wrapper */
@@ -136,14 +138,14 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 408px;
+      max-width: 404px;
       padding: 1.5px;
       border-radius: 26px;
       overflow: hidden;
       box-shadow:
-        0 24px 70px rgba(0, 0, 0, 0.85),
-        0 0 40px rgba(0, 245, 160, 0.12);
-      animation: riseIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+        0 20px 60px rgba(0, 0, 0, 0.85),
+        0 0 36px rgba(0, 245, 160, 0.14);
+      animation: riseIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
 
     .card-frame::before {
@@ -160,6 +162,7 @@
         rgba(251, 191, 36, 0.65) 280deg,
         transparent 340deg
       );
+      will-change: transform;
       animation: borderSpin 6s linear infinite;
     }
 
@@ -168,19 +171,17 @@
     }
 
     @keyframes riseIn {
-      from { opacity: 0; transform: translateY(18px) scale(0.97); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+      from { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.98); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
     }
 
-    /* Main Glass Card */
+    /* Main Card */
     .hud-shell {
       position: relative;
       z-index: 1;
       background: var(--card-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
       border-radius: 24.5px;
-      padding: 20px 18px 18px;
+      padding: 18px 17px 16px;
       overflow: hidden;
     }
 
@@ -189,9 +190,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 18px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      margin-bottom: 15px;
+      padding-bottom: 11px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
     .live-pill {
@@ -200,14 +201,13 @@
       gap: 7px;
       font-size: 10px;
       font-weight: 800;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--emerald);
       background: rgba(0, 245, 160, 0.1);
-      border: 1px solid rgba(0, 245, 160, 0.28);
+      border: 1px solid rgba(0, 245, 160, 0.3);
       padding: 5px 10px;
       border-radius: 999px;
-      box-shadow: 0 0 18px rgba(0, 245, 160, 0.12);
     }
 
     .signal-dot {
@@ -221,17 +221,17 @@
 
     @keyframes pulseDot {
       0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.45); opacity: 0.45; }
+      50% { transform: scale(1.4); opacity: 0.5; }
     }
 
     .sys-tag {
       font-size: 10px;
       font-weight: 800;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--gold);
-      background: rgba(251, 191, 36, 0.1);
-      border: 1px solid rgba(251, 191, 36, 0.3);
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.32);
       padding: 5px 10px;
       border-radius: 999px;
     }
@@ -239,14 +239,14 @@
     /* Hero Section */
     .hero {
       text-align: center;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .avatar-stage {
       position: relative;
-      width: 104px;
-      height: 104px;
-      margin: 0 auto 14px;
+      width: 98px;
+      height: 98px;
+      margin: 0 auto 12px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -254,16 +254,16 @@
 
     .avatar-glow {
       position: absolute;
-      inset: -6px;
+      inset: -5px;
       border-radius: 50%;
       background: radial-gradient(circle, rgba(0, 245, 160, 0.4), rgba(0, 217, 245, 0.16), transparent 70%);
-      filter: blur(10px);
+      filter: blur(8px);
       animation: haloPulse 3s ease-in-out infinite;
     }
 
     @keyframes haloPulse {
       0%, 100% { transform: scale(0.95); opacity: 0.7; }
-      50% { transform: scale(1.08); opacity: 1; }
+      50% { transform: scale(1.06); opacity: 1; }
     }
 
     .avatar-ring {
@@ -274,6 +274,7 @@
       border-top-color: var(--emerald);
       border-right-color: var(--cyan);
       border-bottom-color: var(--gold);
+      will-change: transform;
       animation: spin 5.5s linear infinite;
     }
 
@@ -283,22 +284,22 @@
 
     .avatar-img {
       position: relative;
-      width: 88px;
-      height: 88px;
+      width: 84px;
+      height: 84px;
       border-radius: 50%;
       object-fit: cover;
       display: block;
       background: #0d1520;
       border: 3px solid #060b11;
-      box-shadow: 0 0 24px rgba(0, 245, 160, 0.25);
+      box-shadow: 0 0 20px rgba(0, 245, 160, 0.25);
     }
 
     .verified-chip {
       position: absolute;
-      bottom: 4px;
-      right: 4px;
-      width: 25px;
-      height: 25px;
+      bottom: 3px;
+      right: 3px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       background: linear-gradient(135deg, var(--emerald), var(--cyan));
       color: #03100d;
@@ -310,9 +311,9 @@
     }
 
     .hero-title {
-      font-size: 1.5rem;
+      font-size: 1.48rem;
       font-weight: 900;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
       text-transform: uppercase;
       background: linear-gradient(100deg, #ffffff 10%, #a7f3d0 45%, #38bdf8 90%);
       -webkit-background-clip: text;
@@ -324,64 +325,63 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      margin-top: 6px;
-      font-size: 11px;
+      margin-top: 5px;
+      font-size: 10.5px;
       font-weight: 800;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold);
-      text-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
     }
 
     .hero-desc {
       margin-top: 8px;
       font-size: 12.5px;
-      color: var(--muted);
+      color: #cbd5e1;
       line-height: 1.48;
-      padding: 0 6px;
+      padding: 0 4px;
     }
 
-    /* Animated Feature Cards */
+    /* Value Highlight Modules */
     .modules {
       display: flex;
       flex-direction: column;
-      gap: 9px;
-      margin-bottom: 18px;
+      gap: 8px;
+      margin-bottom: 16px;
     }
 
     .mod-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 11px 13px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      animation: slideFade 0.45s ease both;
+      padding: 10.5px 12px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      animation: slideFade 0.35s ease both;
     }
 
-    .mod-row:nth-child(1) { animation-delay: 0.08s; }
-    .mod-row:nth-child(2) { animation-delay: 0.16s; }
-    .mod-row:nth-child(3) { animation-delay: 0.24s; }
+    .mod-row:nth-child(1) { animation-delay: 0.05s; }
+    .mod-row:nth-child(2) { animation-delay: 0.1s; }
+    .mod-row:nth-child(3) { animation-delay: 0.15s; }
 
     @keyframes slideFade {
-      from { opacity: 0; transform: translateX(-12px); }
-      to { opacity: 1; transform: translateX(0); }
+      from { opacity: 0; transform: translate3d(-10px, 0, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
     .mod-left {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       font-size: 12.5px;
       font-weight: 600;
-      color: #f1f5f9;
+      color: #f8fafc;
     }
 
     .mod-idx {
-      width: 26px;
-      height: 26px;
-      border-radius: 8px;
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -389,52 +389,53 @@
       font-weight: 900;
       color: var(--emerald);
       background: rgba(0, 245, 160, 0.12);
-      border: 1px solid rgba(0, 245, 160, 0.25);
+      border: 1px solid rgba(0, 245, 160, 0.28);
+      flex-shrink: 0;
     }
 
     .mod-row.gold .mod-idx {
       color: var(--gold);
       background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.25);
+      border-color: rgba(251, 191, 36, 0.28);
     }
 
     .mod-status {
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.07em;
       color: var(--emerald);
-      opacity: 0.85;
+      white-space: nowrap;
     }
 
     .mod-row.gold .mod-status {
       color: var(--gold);
     }
 
-    /* Direct Shimmer CTA Button */
+    /* High-Converting Direct Shimmer CTA */
     .cta-btn {
       position: relative;
       overflow: hidden;
       width: 100%;
       border: none;
       border-radius: 15px;
-      padding: 16px 20px;
+      padding: 15px 18px;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      font-size: 0.98rem;
+      gap: 9px;
+      font-size: 0.96rem;
       font-weight: 900;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       cursor: pointer;
       color: #02120e;
       background: linear-gradient(95deg, #00f5a0 0%, #00d9f5 100%);
       box-shadow:
-        0 0 26px rgba(0, 245, 160, 0.5),
-        0 0 55px rgba(0, 217, 245, 0.24);
+        0 0 24px rgba(0, 245, 160, 0.48),
+        0 0 48px rgba(0, 217, 245, 0.22);
       animation: ctaGlow 2.2s ease-in-out infinite;
-      transition: transform 0.15s ease, opacity 0.2s ease;
+      transition: transform 0.12s ease, opacity 0.15s ease;
     }
 
     .cta-btn::after {
@@ -442,7 +443,7 @@
       position: absolute;
       top: 0;
       left: -80%;
-      width: 55%;
+      width: 50%;
       height: 100%;
       background: linear-gradient(
         115deg,
@@ -450,7 +451,7 @@
         rgba(255, 255, 255, 0.55),
         transparent
       );
-      animation: shimmerSweep 2.6s ease-in-out infinite;
+      animation: shimmerSweep 2.4s ease-in-out infinite;
     }
 
     @keyframes shimmerSweep {
@@ -460,10 +461,10 @@
 
     @keyframes ctaGlow {
       0%, 100% {
-        box-shadow: 0 0 22px rgba(0, 245, 160, 0.42), 0 0 42px rgba(0, 217, 245, 0.2);
+        box-shadow: 0 0 20px rgba(0, 245, 160, 0.4), 0 0 38px rgba(0, 217, 245, 0.18);
       }
       50% {
-        box-shadow: 0 0 34px rgba(0, 245, 160, 0.78), 0 0 65px rgba(0, 217, 245, 0.4);
+        box-shadow: 0 0 32px rgba(0, 245, 160, 0.72), 0 0 60px rgba(0, 217, 245, 0.36);
       }
     }
 
@@ -471,21 +472,30 @@
       transform: scale(0.97);
     }
 
+    .cta-sub {
+      text-align: center;
+      font-size: 10.5px;
+      color: var(--emerald);
+      font-weight: 700;
+      margin-top: 8px;
+      letter-spacing: 0.02em;
+    }
+
     .status-note {
       display: none;
       text-align: center;
       font-size: 11px;
       color: var(--gold);
-      margin-top: 9px;
+      margin-top: 7px;
       font-weight: 700;
     }
 
     .footer-meta {
-      margin-top: 14px;
+      margin-top: 12px;
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       font-size: 9.5px;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -494,11 +504,11 @@
     }
 
     .disclaimer {
-      margin-top: 13px;
-      padding-top: 11px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.09);
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.1);
       font-size: 8.8px;
-      line-height: 1.48;
+      line-height: 1.45;
       color: #64748b;
       text-align: center;
     }
@@ -525,8 +535,7 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      background: rgba(9, 16, 24, 0.92);
-      backdrop-filter: blur(10px);
+      background: rgba(9, 16, 24, 0.94);
       border: 1px solid rgba(251, 191, 36, 0.45);
       border-radius: 999px;
       color: #f8fafc;
@@ -536,13 +545,12 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
       cursor: pointer;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7), 0 0 18px rgba(251, 191, 36, 0.14);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.7), 0 0 16px rgba(251, 191, 36, 0.14);
+      transition: transform 0.2s ease;
     }
 
     .promo-fab:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8), 0 0 24px rgba(251, 191, 36, 0.28);
     }
 
     .promo-dot {
@@ -563,8 +571,7 @@
       position: fixed;
       inset: 0;
       z-index: 1000;
-      background: rgba(2, 6, 10, 0.82);
-      backdrop-filter: blur(8px);
+      background: rgba(2, 6, 10, 0.84);
       display: none;
       align-items: center;
       justify-content: center;
@@ -584,13 +591,13 @@
     .promo-modal {
       width: 100%;
       max-width: 332px;
-      background: linear-gradient(165deg, rgba(14, 22, 34, 0.96), rgba(6, 10, 16, 0.98));
+      background: linear-gradient(165deg, rgba(14, 22, 34, 0.98), rgba(6, 10, 16, 0.98));
       border: 1px solid rgba(251, 191, 36, 0.45);
       border-radius: 22px;
       padding: 24px 18px 18px;
       position: relative;
       text-align: center;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9), 0 0 40px rgba(251, 191, 36, 0.14);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9), 0 0 36px rgba(251, 191, 36, 0.14);
     }
 
     .promo-close {
@@ -647,7 +654,7 @@
       text-transform: uppercase;
       color: #140d00;
       background: linear-gradient(95deg, #fbbf24, #fde047);
-      box-shadow: 0 0 24px rgba(251, 191, 36, 0.4);
+      box-shadow: 0 0 22px rgba(251, 191, 36, 0.38);
     }
   </style>
 </head>
@@ -666,9 +673,9 @@
       <div class="sys-bar">
         <div class="live-pill">
           <span class="signal-dot"></span>
-          <span>Educational</span>
+          <span>Free Access</span>
         </div>
-        <span class="sys-tag">Community</span>
+        <span class="sys-tag">Chart Learning</span>
       </div>
 
       <!-- Center Hero Profile -->
@@ -680,8 +687,11 @@
             src="T2W.jpeg"
             alt="TRADE2WIN Community"
             class="avatar-img"
+            width="84"
+            height="84"
             loading="eager"
-            decoding="async"
+            decoding="sync"
+            fetchpriority="high"
             onerror="this.onerror=null; this.src='https://placehold.co/200x200/091018/00f5a0?text=T2W';"
           />
           <span class="verified-chip" title="Learning Community">
@@ -691,8 +701,8 @@
           </span>
         </div>
         <h1 class="hero-title">TRADE2WIN Community</h1>
-        <span class="hero-subname">✦ Market Learning Hub ✦</span>
-        <p class="hero-desc">Educational discussions on historical chart patterns, market structure concepts, and disciplined risk awareness shared on Telegram.</p>
+        <span class="hero-subname">✦ Official Learning Channel ✦</span>
+        <p class="hero-desc">Learn daily chart breakdowns, market structure logic &amp; disciplined risk management directly on Telegram.</p>
       </div>
 
       <!-- Feature Modules -->
@@ -700,23 +710,23 @@
         <div class="mod-row">
           <div class="mod-left">
             <span class="mod-idx">01</span>
-            <span>Chart Structure Case Studies</span>
+            <span>Daily Chart Case Studies</span>
           </div>
-          <span class="mod-status">Learn</span>
+          <span class="mod-status">Included</span>
         </div>
         <div class="mod-row gold">
           <div class="mod-left">
             <span class="mod-idx">02</span>
-            <span>Price Behavior Concepts</span>
+            <span>Price Action &amp; Structure Notes</span>
           </div>
           <span class="mod-status">Core</span>
         </div>
         <div class="mod-row">
           <div class="mod-left">
             <span class="mod-idx">03</span>
-            <span>Risk Awareness &amp; Discipline</span>
+            <span>Risk Management Discipline</span>
           </div>
-          <span class="mod-status">Guide</span>
+          <span class="mod-status">Essential</span>
         </div>
       </div>
 
@@ -725,8 +735,9 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
           <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
         </svg>
-        <span id="btnText">Join Community on Telegram &rarr;</span>
+        <span id="btnText">Join Free on Telegram &rarr;</span>
       </button>
+      <div class="cta-sub">Instant Telegram Redirect &bull; No Signup Required</div>
       <div id="statusNote" class="status-note"></div>
 
       <div class="footer-meta">
@@ -770,7 +781,7 @@
   <script>
     (function () {
       const pageLoadTime = Date.now();
-      const MIN_DWELL_MS = 800; // Instant bot clicks blocked
+      const MIN_DWELL_MS = 250; // Fast enough for real users, still blocks instant bots
       const encodedLink = "aHR0cHM6Ly90Lm1lLyszQV9Hdk15RHpoRTRPRFps"; // https://t.me/+3A_GvMyDzhE4ODZl
       const SESSION_KEY = "t2w_edu_lead_fired_v1";
 
@@ -779,14 +790,7 @@
       const statusNote = document.getElementById("statusNote");
       const botTrap = document.getElementById("bot_trap");
 
-      let hasRealInteraction = false;
       let hasFired = false;
-
-      ["pointerdown", "touchstart", "mousemove", "scroll"].forEach(function (evt) {
-        window.addEventListener(evt, function () {
-          hasRealInteraction = true;
-        }, { once: true, passive: true });
-      });
 
       function isBotEnvironment(e) {
         if (botTrap && botTrap.value.trim() !== "") return true;
@@ -798,22 +802,17 @@
       joinBtn.addEventListener("click", function (e) {
         e.preventDefault();
 
-        // Layer 1: Hard bot checks (silently drop)
+        // Layer 1: Hard bot checks
         if (isBotEnvironment(e)) return;
 
-        // Layer 2: Dwell-time check
+        // Layer 2: Short dwell-time check
         if (Date.now() - pageLoadTime < MIN_DWELL_MS) {
-          statusNote.textContent = "Verifying connection, please tap again...";
+          statusNote.textContent = "Please tap again to open Telegram...";
           statusNote.style.display = "block";
           return;
         }
 
-        // Layer 3: Interaction sanity check
-        if (!hasRealInteraction) {
-          hasRealInteraction = true;
-        }
-
-        // Layer 4: Prevent duplicate Lead firing in same session
+        // Layer 3: Prevent duplicate Lead firing in same session
         if (hasFired) return;
         hasFired = true;
 
@@ -838,10 +837,10 @@
           } catch (err) {}
         }
 
-        // Safe 300ms delay so Meta Pixel finishes sending before same-tab redirect
+        // Safe delay so Meta Pixel finishes sending before redirect
         setTimeout(function () {
           window.location.href = targetUrl;
-        }, 300);
+        }, 280);
       });
 
       // Promo Modal Logic
