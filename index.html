@@ -1,873 +1,457 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T2W Community ™️</title>
 
-  <!-- Meta-Safe Educational SEO -->
-  <title>TRADE2WIN Community | Market Analysis &amp; Chart Learning</title>
-  <meta name="description" content="Join TRADE2WIN Community on Telegram for free educational market structure studies, historical chart breakdowns, price behavior concepts, and disciplined risk awareness." />
-  <meta name="keywords" content="market education, chart analysis, technical concepts, price behavior, risk awareness, learning community, trading psychology" />
-  <meta name="robots" content="index, follow" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="TRADE2WIN Community | Free Chart Learning Hub" />
-  <meta property="og:description" content="Educational learning community focused on chart reading, market structure concepts, and disciplined risk awareness." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="T2W.jpeg" />
-
-  <!-- Fast Asset Preloading for Meta In-App Browser -->
-  <link rel="preload" as="image" href="T2W.jpeg" fetchpriority="high" />
-  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
-  <link rel="dns-prefetch" href="https://t.me" />
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "TRADE2WIN Community",
-    "description": "Educational Telegram community focused on chart reading concepts, market structure analysis, and risk awareness learning.",
-    "knowsAbout": ["Technical Chart Analysis", "Market Structure", "Risk Awareness", "Financial Literacy"]
-  }
-  </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1164294173019854');
-  fbq('track', 'PageView', { content_category: 'Education' });
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1164294173019854&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
-
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3049145088754906');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3049145088754906&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+  
   <style>
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      -webkit-tap-highlight-color: transparent;
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    :root {
-      --bg: #03070b;
-      --card-bg: rgba(9, 16, 24, 0.94);
-      --emerald: #00f5a0;
-      --cyan: #00d9f5;
-      --gold: #fbbf24;
-      --text: #f8fafc;
-      --muted: #94a3b8;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
     body {
       min-height: 100vh;
-      min-height: 100dvh;
-      background-color: var(--bg);
-      color: var(--text);
       display: flex;
       flex-direction: column;
-      align-items: center;
       justify-content: center;
-      padding: 16px 14px 70px;
-      overflow-x: hidden;
+      align-items: center;
+      color: #ffffff;
+      background-color: #03080c;
       position: relative;
-      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      padding: 20px 12px;
     }
 
-    /* Subtle Background Grid */
-    body::before {
-      content: "";
+    /* Animated Background Container */
+    .bg-animation {
       position: fixed;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(0, 245, 160, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 245, 160, 0.03) 1px, transparent 1px);
-      background-size: 38px 38px;
-      mask-image: radial-gradient(circle at 50% 45%, black 30%, transparent 78%);
-      -webkit-mask-image: radial-gradient(circle at 50% 45%, black 30%, transparent 78%);
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
       pointer-events: none;
-      z-index: 0;
     }
 
-    /* GPU-Lightweight Ambient Orbs */
-    .orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(42px);
-      opacity: 0.3;
-      pointer-events: none;
-      z-index: 0;
-      will-change: transform;
-      animation: floatOrb 12s ease-in-out infinite alternate;
+    /* Grid Line Movement */
+    .grid-overlay {
+      position: absolute;
+      width: 200%;
+      height: 200%;
+      top: -50%;
+      left: -50%;
+      background-image: 
+        linear-gradient(rgba(0, 255, 136, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 136, 0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      animation: gridMove 20s linear infinite;
     }
 
-    .orb-1 {
-      width: 220px;
-      height: 220px;
-      background: radial-gradient(circle, var(--emerald), transparent 70%);
-      top: -50px;
-      left: -50px;
+    @keyframes gridMove {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(40px); }
     }
 
-    .orb-2 {
-      width: 240px;
-      height: 240px;
-      background: radial-gradient(circle, var(--cyan), transparent 70%);
-      bottom: -60px;
-      right: -60px;
-      animation-delay: -5s;
+    /* Wave Line Animation */
+    .chart-wave {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0.4;
     }
 
-    @keyframes floatOrb {
-      0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(18px, 20px, 0) scale(1.05); }
+    .wave-path {
+      fill: none;
+      stroke: #ff0055;
+      stroke-width: 3;
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+      animation: dash 4s ease-in-out infinite alternate, glow 2s ease-in-out infinite alternate;
     }
 
-    /* Rotating Conic Border Wrapper */
-    .card-frame {
+    @keyframes dash {
+      from { stroke-dashoffset: 1000; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 2px #ff0055); }
+      to { filter: drop-shadow(0 0 8px #ff0055); }
+    }
+
+    /* Pulsing Green Candlesticks */
+    .candlestick {
+      animation: pulseBar 1.5s infinite alternate ease-in-out;
+    }
+
+    @keyframes pulseBar {
+      0% { opacity: 0.3; transform: scaleY(0.95); }
+      100% { opacity: 0.7; transform: scaleY(1.05); }
+    }
+
+    /* Layer Container Styling */
+    .container {
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 404px;
-      padding: 1.5px;
-      border-radius: 26px;
-      overflow: hidden;
-      box-shadow:
-        0 20px 60px rgba(0, 0, 0, 0.85),
-        0 0 36px rgba(0, 245, 160, 0.14);
-      animation: riseIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    .card-frame::before {
-      content: "";
-      position: absolute;
-      inset: -60%;
-      background: conic-gradient(
-        from 0deg,
-        transparent 0deg,
-        rgba(0, 245, 160, 0.85) 50deg,
-        rgba(0, 217, 245, 0.7) 100deg,
-        transparent 160deg,
-        transparent 220deg,
-        rgba(251, 191, 36, 0.65) 280deg,
-        transparent 340deg
-      );
-      will-change: transform;
-      animation: borderSpin 6s linear infinite;
-    }
-
-    @keyframes borderSpin {
-      to { transform: rotate(360deg); }
-    }
-
-    @keyframes riseIn {
-      from { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.98); }
-      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
-    }
-
-    /* Main Card */
-    .hud-shell {
-      position: relative;
-      z-index: 1;
-      background: var(--card-bg);
-      border-radius: 24.5px;
-      padding: 18px 17px 16px;
-      overflow: hidden;
-    }
-
-    /* Top Status Bar */
-    .sys-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 15px;
-      padding-bottom: 11px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .live-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--emerald);
-      background: rgba(0, 245, 160, 0.1);
-      border: 1px solid rgba(0, 245, 160, 0.3);
-      padding: 5px 10px;
-      border-radius: 999px;
-    }
-
-    .signal-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
-      box-shadow: 0 0 10px var(--emerald);
-      animation: pulseDot 1.6s ease-in-out infinite;
-    }
-
-    @keyframes pulseDot {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.4); opacity: 0.5; }
-    }
-
-    .sys-tag {
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--gold);
-      background: rgba(251, 191, 36, 0.12);
-      border: 1px solid rgba(251, 191, 36, 0.32);
-      padding: 5px 10px;
-      border-radius: 999px;
-    }
-
-    /* Hero Section */
-    .hero {
+      max-width: 410px;
+      padding: 24px 18px;
       text-align: center;
-      margin-bottom: 16px;
-    }
-
-    .avatar-stage {
-      position: relative;
-      width: 98px;
-      height: 98px;
-      margin: 0 auto 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .avatar-glow {
-      position: absolute;
-      inset: -5px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(0, 245, 160, 0.4), rgba(0, 217, 245, 0.16), transparent 70%);
-      filter: blur(8px);
-      animation: haloPulse 3s ease-in-out infinite;
-    }
-
-    @keyframes haloPulse {
-      0%, 100% { transform: scale(0.95); opacity: 0.7; }
-      50% { transform: scale(1.06); opacity: 1; }
-    }
-
-    .avatar-ring {
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      border: 2px solid transparent;
-      border-top-color: var(--emerald);
-      border-right-color: var(--cyan);
-      border-bottom-color: var(--gold);
-      will-change: transform;
-      animation: spin 5.5s linear infinite;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    .avatar-img {
-      position: relative;
-      width: 84px;
-      height: 84px;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      background: #0d1520;
-      border: 3px solid #060b11;
-      box-shadow: 0 0 20px rgba(0, 245, 160, 0.25);
-    }
-
-    .verified-chip {
-      position: absolute;
-      bottom: 3px;
-      right: 3px;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      color: #03100d;
-      border: 2.5px solid #060b11;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 12px rgba(0, 245, 160, 0.6);
-    }
-
-    .hero-title {
-      font-size: 1.48rem;
-      font-weight: 900;
-      letter-spacing: -0.015em;
-      text-transform: uppercase;
-      background: linear-gradient(100deg, #ffffff 10%, #a7f3d0 45%, #38bdf8 90%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      line-height: 1.15;
-    }
-
-    .hero-subname {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 5px;
-      font-size: 10.5px;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    .hero-desc {
-      margin-top: 8px;
-      font-size: 12.5px;
-      color: #cbd5e1;
-      line-height: 1.48;
-      padding: 0 4px;
-    }
-
-    /* Value Highlight Modules */
-    .modules {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .mod-row {
-      display: flex;
       align-items: center;
-      justify-content: space-between;
-      padding: 10.5px 12px;
-      border-radius: 13px;
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(3, 8, 12, 0.85);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
       border: 1px solid rgba(255, 255, 255, 0.08);
-      animation: slideFade 0.35s ease both;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+      margin-bottom: 15px;
     }
 
-    .mod-row:nth-child(1) { animation-delay: 0.05s; }
-    .mod-row:nth-child(2) { animation-delay: 0.1s; }
-    .mod-row:nth-child(3) { animation-delay: 0.15s; }
-
-    @keyframes slideFade {
-      from { opacity: 0; transform: translate3d(-10px, 0, 0); }
-      to { opacity: 1; transform: translate3d(0, 0, 0); }
-    }
-
-    .mod-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: #f8fafc;
-    }
-
-    .mod-idx {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 10px;
+    .main-title {
+      font-size: 26px;
       font-weight: 900;
-      color: var(--emerald);
-      background: rgba(0, 245, 160, 0.12);
-      border: 1px solid rgba(0, 245, 160, 0.28);
-      flex-shrink: 0;
-    }
-
-    .mod-row.gold .mod-idx {
-      color: var(--gold);
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.28);
-    }
-
-    .mod-status {
-      font-size: 9px;
-      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+      color: #ffffff;
       text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--emerald);
-      white-space: nowrap;
     }
 
-    .mod-row.gold .mod-status {
-      color: var(--gold);
+    .logo-container {
+      margin-bottom: 12px;
     }
 
-    /* High-Converting Direct Shimmer CTA */
-    .cta-btn {
-      position: relative;
-      overflow: hidden;
-      width: 100%;
-      border: none;
-      border-radius: 15px;
-      padding: 15px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      font-size: 0.96rem;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      cursor: pointer;
-      color: #02120e;
-      background: linear-gradient(95deg, #00f5a0 0%, #00d9f5 100%);
-      box-shadow:
-        0 0 24px rgba(0, 245, 160, 0.48),
-        0 0 48px rgba(0, 217, 245, 0.22);
-      animation: ctaGlow 2.2s ease-in-out infinite;
-      transition: transform 0.12s ease, opacity 0.15s ease;
-    }
-
-    .cta-btn::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -80%;
-      width: 50%;
-      height: 100%;
-      background: linear-gradient(
-        115deg,
-        transparent,
-        rgba(255, 255, 255, 0.55),
-        transparent
-      );
-      animation: shimmerSweep 2.4s ease-in-out infinite;
-    }
-
-    @keyframes shimmerSweep {
-      0% { left: -80%; }
-      55%, 100% { left: 140%; }
-    }
-
-    @keyframes ctaGlow {
-      0%, 100% {
-        box-shadow: 0 0 20px rgba(0, 245, 160, 0.4), 0 0 38px rgba(0, 217, 245, 0.18);
-      }
-      50% {
-        box-shadow: 0 0 32px rgba(0, 245, 160, 0.72), 0 0 60px rgba(0, 217, 245, 0.36);
-      }
-    }
-
-    .cta-btn:active {
-      transform: scale(0.97);
-    }
-
-    .cta-sub {
-      text-align: center;
-      font-size: 10.5px;
-      color: var(--emerald);
-      font-weight: 700;
-      margin-top: 8px;
-      letter-spacing: 0.02em;
-    }
-
-    .status-note {
-      display: none;
-      text-align: center;
-      font-size: 11px;
-      color: var(--gold);
-      margin-top: 7px;
-      font-weight: 700;
-    }
-
-    .footer-meta {
-      margin-top: 12px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      font-size: 9.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: #64748b;
-    }
-
-    .disclaimer {
-      margin-top: 11px;
-      padding-top: 10px;
-      border-top: 1px dashed rgba(255, 255, 255, 0.1);
-      font-size: 8.8px;
-      line-height: 1.45;
-      color: #64748b;
-      text-align: center;
-    }
-
-    .disclaimer p + p {
-      margin-top: 4px;
-    }
-
-    .hp-trap {
-      position: absolute;
-      left: -9999px;
-      width: 1px;
-      height: 1px;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    /* Floating Promo Button */
-    .promo-fab {
-      position: fixed;
-      right: 14px;
-      bottom: 14px;
-      z-index: 900;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: rgba(9, 16, 24, 0.94);
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      border-radius: 999px;
-      color: #f8fafc;
-      padding: 8px 13px;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      cursor: pointer;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.7), 0 0 16px rgba(251, 191, 36, 0.14);
-      transition: transform 0.2s ease;
-    }
-
-    .promo-fab:hover {
-      transform: translateY(-2px);
-    }
-
-    .promo-dot {
-      width: 6.5px;
-      height: 6.5px;
-      background: var(--gold);
+    .logo-circle {
+      width: 145px;
+      height: 145px;
       border-radius: 50%;
-      box-shadow: 0 0 10px var(--gold);
-      animation: pulseDot 1.4s infinite;
-    }
-
-    .promo-fab .highlight {
-      color: var(--gold);
-    }
-
-    /* Promo Modal */
-    .promo-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      background: rgba(2, 6, 10, 0.84);
-      display: none;
+      border: 3.5px solid #ffffff;
+      display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      background-color: #000000;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
     }
 
-    .promo-overlay.active {
-      display: flex;
-      animation: fadeOverlay 0.2s ease;
-    }
-
-    @keyframes fadeOverlay {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    .promo-modal {
+    .logo-img {
       width: 100%;
-      max-width: 332px;
-      background: linear-gradient(165deg, rgba(14, 22, 34, 0.98), rgba(6, 10, 16, 0.98));
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      border-radius: 22px;
-      padding: 24px 18px 18px;
-      position: relative;
-      text-align: center;
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.9), 0 0 36px rgba(251, 191, 36, 0.14);
+      height: 100%;
+      object-fit: cover;
     }
 
-    .promo-close {
+    .timer {
+      font-size: 90px;
+      font-weight: 900;
+      color: #00e611;
+      line-height: 1;
+      margin: 8px 0 22px 0;
+      text-shadow: 0 0 20px rgba(0, 230, 17, 0.6);
+    }
+
+    .features-list {
+      list-style: none;
+      width: 100%;
+      margin-top: 20px;
+      margin-bottom: 24px;
+    }
+
+    .features-list li {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .features-list .sub-heading {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #d1d5db;
+      margin-top: -4px;
+      margin-bottom: 12px;
+    }
+
+    .features-list .highlight-text {
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .promo-banner {
+      border: 1.5px solid #ff0000;
+      color: #ffffff;
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 9px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+
+    .promo-banner a {
+      color: #ff4d4d;
+      text-decoration: underline;
+    }
+
+    .cta-button {
+      display: block;
+      width: 100%;
+      background-color: #00ff1a;
+      color: #000000;
+      font-size: 22px;
+      font-weight: 900;
+      text-decoration: none;
+      padding: 16px 16px;
+      border-radius: 12px;
+      box-shadow: 0 4px 25px rgba(0, 255, 26, 0.6);
+      cursor: pointer;
+      border: none;
+      transition: transform 0.1s ease;
+    }
+
+    .cta-button:active {
+      transform: scale(0.98);
+    }
+
+    /* Footer Links */
+    .footer-links {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: #888;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #00ff1a;
+    }
+
+    /* Meta Compliance Disclaimer */
+    .meta-disclaimer {
+      position: relative;
+      z-index: 2;
+      max-width: 410px;
+      text-align: center;
+      font-size: 10px;
+      line-height: 1.4;
+      color: #6b7280;
+      padding: 0 8px;
+    }
+
+    /* Modals / Popups */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 10;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: #0b141a;
+      border: 1px solid #00ff1a;
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 400px;
+      width: 100%;
+      color: #ddd;
+      position: relative;
+      text-align: left;
+    }
+
+    .modal-content h3 {
+      color: #00ff1a;
+      margin-bottom: 10px;
+    }
+
+    .modal-content p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .close-btn {
       position: absolute;
       top: 10px;
-      right: 12px;
-      background: transparent;
-      border: none;
-      color: #94a3b8;
-      font-size: 22px;
-      cursor: pointer;
-    }
-
-    .promo-tag {
-      display: inline-block;
-      font-size: 9px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold);
-      background: rgba(251, 191, 36, 0.1);
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-bottom: 11px;
-    }
-
-    .promo-title {
-      font-size: 1.2rem;
-      font-weight: 900;
+      right: 15px;
+      font-size: 20px;
       color: #fff;
-      margin-bottom: 7px;
-    }
-
-    .promo-desc {
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.5;
-      margin-bottom: 16px;
-    }
-
-    .promo-tg-btn {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      text-decoration: none;
-      border-radius: 13px;
-      padding: 13px 16px;
-      font-size: 0.9rem;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: #140d00;
-      background: linear-gradient(95deg, #fbbf24, #fde047);
-      box-shadow: 0 0 22px rgba(251, 191, 36, 0.38);
+      cursor: pointer;
     }
   </style>
 </head>
 <body>
 
-  <!-- Ambient Glow Orbs -->
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
+  <!-- Background Animation -->
+  <div class="bg-animation">
+    <div class="grid-overlay"></div>
+    
+    <svg class="chart-wave" viewBox="0 0 400 800" preserveAspectRatio="none">
+      <g class="candlestick" style="animation-delay: 0s;">
+        <rect x="60" y="250" width="10" height="150" fill="#00e611" />
+        <line x1="65" y1="200" x2="65" y2="430" stroke="#00e611" stroke-width="2" />
+      </g>
 
-  <div class="card-frame">
-    <main class="hud-shell">
-      <!-- Invisible Honeypot Trap -->
-      <input type="text" id="bot_trap" class="hp-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <g class="candlestick" style="animation-delay: 0.5s;">
+        <rect x="180" y="380" width="10" height="200" fill="#00e611" />
+        <line x1="185" y1="320" x2="185" y2="610" stroke="#00e611" stroke-width="2" />
+      </g>
 
-      <!-- Top Status -->
-      <div class="sys-bar">
-        <div class="live-pill">
-          <span class="signal-dot"></span>
-          <span>Free Access</span>
-        </div>
-        <span class="sys-tag">Chart Learning</span>
-      </div>
+      <g class="candlestick" style="animation-delay: 1s;">
+        <rect x="300" y="180" width="10" height="280" fill="#00e611" />
+        <line x1="305" y1="120" x2="305" y2="500" stroke="#00e611" stroke-width="2" />
+      </g>
 
-      <!-- Center Hero Profile -->
-      <div class="hero">
-        <div class="avatar-stage">
-          <div class="avatar-glow"></div>
-          <div class="avatar-ring"></div>
-          <img
-            src="T2W.jpeg"
-            alt="TRADE2WIN Community"
-            class="avatar-img"
-            width="84"
-            height="84"
-            loading="eager"
-            decoding="sync"
-            fetchpriority="high"
-            onerror="this.onerror=null; this.src='https://placehold.co/200x200/091018/00f5a0?text=T2W';"
-          />
-          <span class="verified-chip" title="Learning Community">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="20 6 9 17 4 12"></polyline>
-            </svg>
-          </span>
-        </div>
-        <h1 class="hero-title">TRADE2WIN Community</h1>
-        <span class="hero-subname">✦ Official Learning Channel ✦</span>
-        <p class="hero-desc">Learn daily chart breakdowns, market structure logic &amp; disciplined risk management directly on Telegram.</p>
-      </div>
-
-      <!-- Feature Modules -->
-      <div class="modules">
-        <div class="mod-row">
-          <div class="mod-left">
-            <span class="mod-idx">01</span>
-            <span>Daily Chart Case Studies</span>
-          </div>
-          <span class="mod-status">Included</span>
-        </div>
-        <div class="mod-row gold">
-          <div class="mod-left">
-            <span class="mod-idx">02</span>
-            <span>Price Action &amp; Structure Notes</span>
-          </div>
-          <span class="mod-status">Core</span>
-        </div>
-        <div class="mod-row">
-          <div class="mod-left">
-            <span class="mod-idx">03</span>
-            <span>Risk Management Discipline</span>
-          </div>
-          <span class="mod-status">Essential</span>
-        </div>
-      </div>
-
-      <!-- Direct 1-Click Join CTA -->
-      <button id="joinTgBtn" type="button" class="cta-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
-        </svg>
-        <span id="btnText">Join Free on Telegram &rarr;</span>
-      </button>
-      <div class="cta-sub">Instant Telegram Redirect &bull; No Signup Required</div>
-      <div id="statusNote" class="status-note"></div>
-
-      <div class="footer-meta">
-        <span>Educational Only</span>
-        <span>•</span>
-        <span>Bot Protected</span>
-        <span>•</span>
-        <span>Telegram</span>
-      </div>
-
-      <!-- Disclaimer -->
-      <div class="disclaimer">
-        <p><strong>Disclaimer:</strong> Strictly for educational &amp; informational purposes only. We are not registered financial advisors and do not provide buy/sell calls, tips, or assured returns.</p>
-        <p>This site is not a part of the Facebook&trade; website or Facebook&trade; Inc., and is NOT endorsed by Facebook&trade; in any way.</p>
-      </div>
-    </main>
+      <path class="wave-path" d="M 0 550 Q 80 300, 160 500 T 320 250 T 400 150" />
+      
+      <text x="280" y="220" fill="#ffffff" opacity="0.1" font-size="32" font-weight="bold">22.10</text>
+      <text x="70" y="680" fill="#ffffff" opacity="0.1" font-size="32" font-weight="bold">10.75</text>
+    </svg>
   </div>
 
-  <!-- Floating Promo Badge -->
-  <button type="button" id="openPromoBtn" class="promo-fab" aria-haspopup="dialog" aria-controls="promoModal">
-    <span class="promo-dot"></span>
-    <span>Ads by <span class="highlight">Digital Ads Experts</span></span>
-  </button>
+  <!-- MAIN LANDING PAGE CONTAINER -->
+  <div class="container">
+    <h1 class="main-title">TRADE2WIN FOREX ™️</h1>
 
-  <!-- Promo Modal -->
-  <div id="promoModal" class="promo-overlay" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
-    <div class="promo-modal">
-      <button type="button" id="closePromoBtn" class="promo-close" aria-label="Close popup">&times;</button>
-      <div class="promo-tag">Promoted</div>
-      <h2 id="promoTitle" class="promo-title">Digital Ads Experts</h2>
-      <p class="promo-desc">Grow your online community, optimize landing pages &amp; scale digital reach with strategic ad campaigns.</p>
-      <a href="https://t.me/+gJjF1IpPGOAxN2Y9" target="_blank" rel="noopener noreferrer" class="promo-tg-btn">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
-        </svg>
-        <span>Contact Digital Ads Experts</span>
-      </a>
+    <div class="logo-container">
+      <div class="logo-circle">
+        <img src="trade2win logo.jpg" alt="TRADE2WIN FOREX Logo" class="logo-img">
+      </div>
+    </div>
+
+    <div class="timer" id="countdown">5</div>
+    
+    <a href="https://t.me/+3A_GvMyDzhE4ODZl" class="cta-button" target="_blank">
+      JOIN FREE CHANNEL 🚀
+    </a>
+
+    <ul class="features-list">
+      <li>✅ SMC, Gold Forex, BTC Setups 🏆</li>
+      <li class="sub-heading">TODAY'S MARKET RESULTS</li>
+      <li>✅ Smart money Strategies $ tips</li>
+      <li style="margin-top: 6px;">🏆</li>
+      <li>✅ 5/5 EXPERT TRADING INSIGHTS TODAY</li>
+      <li class="highlight-text">Risk Management Guidance 🏆</li>
+    </ul>
+
+    <div class="promo-banner">
+      📢 PAID PROMOTION: <a href="https://t.me/+JP96Y2n0U8xiZWI1" target="_blank">@Digital Ads Experts</a>
+    </div>
+
+  </div>
+
+  <!-- Footer Info Links -->
+  <div class="footer-links">
+    <a href="javascript:void(0)" onclick="openModal('modal-about')">About Us</a> | 
+    <a href="javascript:void(0)" onclick="openModal('modal-terms')">Terms</a> | 
+    <a href="javascript:void(0)" onclick="openModal('modal-disclaimer')">Disclaimer</a> | 
+    <a href="javascript:void(0)" onclick="openModal('modal-contact')">Contact Us</a>
+  </div>
+
+  <!-- Meta Ads Disclaimer -->
+  <div class="meta-disclaimer">
+    <strong>Disclaimer:</strong> This site is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Facebook™ or Meta™ in any way. FACEBOOK™ is a trademark of Meta Platforms, Inc. All content shared is strictly for educational purposes only and does not constitute financial or investment advice.
+  </div>
+
+  <!-- MODALS / POPUPS -->
+  <div class="modal" id="modal-about">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-about')">&times;</span>
+      <h3>About Us</h3>
+      <p>TRADE2WIN FOREX ™️ provides expert market insights, Smart Money Concept (SMC) setups, and educational tips for Forex, Gold, and BTC traders worldwide.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-terms">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-terms')">&times;</span>
+      <h3>Terms & Conditions</h3>
+      <p>By using our services, you agree that trading carries risks. All predictions and setups shared are for educational purposes only and not financial advice.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-disclaimer">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-disclaimer')">&times;</span>
+      <h3>Disclaimer</h3>
+      <p>Trading Forex, Crypto, and Stocks involves high risk. Never risk money you cannot afford to lose. Past performance does not guarantee future results.</p>
+      <p><strong>Meta Disclaimer:</strong> This site is not a part of the Facebook™ website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Facebook™ or Meta™ in any way. FACEBOOK™ is a trademark of Meta Platforms, Inc.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-contact">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-contact')">&times;</span>
+      <h3>Contact Us</h3>
+      <p>For promos, support, or inquiries, reach out to us via Telegram support or through our official promotion partner link above.</p>
     </div>
   </div>
 
   <script>
-    (function () {
-      const pageLoadTime = Date.now();
-      const MIN_DWELL_MS = 250; // Fast enough for real users, still blocks instant bots
-      const encodedLink = "aHR0cHM6Ly90Lm1lLyszQV9Hdk15RHpoRTRPRFps"; // https://t.me/+3A_GvMyDzhE4ODZl
-      const SESSION_KEY = "t2w_edu_lead_fired_v1";
+    // Countdown timer auto-starts on page load
+    window.onload = function() {
+      startTimer();
+    };
 
-      const joinBtn = document.getElementById("joinTgBtn");
-      const btnText = document.getElementById("btnText");
-      const statusNote = document.getElementById("statusNote");
-      const botTrap = document.getElementById("bot_trap");
+    function startTimer() {
+      let timeLeft = 5;
+      const timerElement = document.getElementById('countdown');
 
-      let hasFired = false;
-
-      function isBotEnvironment(e) {
-        if (botTrap && botTrap.value.trim() !== "") return true;
-        if (navigator.webdriver) return true;
-        if (!e || !e.isTrusted) return true;
-        return false;
-      }
-
-      joinBtn.addEventListener("click", function (e) {
-        e.preventDefault();
-
-        // Layer 1: Hard bot checks
-        if (isBotEnvironment(e)) return;
-
-        // Layer 2: Short dwell-time check
-        if (Date.now() - pageLoadTime < MIN_DWELL_MS) {
-          statusNote.textContent = "Please tap again to open Telegram...";
-          statusNote.style.display = "block";
-          return;
+      const interval = setInterval(() => {
+        timeLeft--;
+        if (timeLeft >= 0) {
+          timerElement.textContent = timeLeft;
+        } else {
+          clearInterval(interval);
         }
+      }, 1000);
+    }
 
-        // Layer 3: Prevent duplicate Lead firing in same session
-        if (hasFired) return;
-        hasFired = true;
+    function openModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
 
-        statusNote.style.display = "none";
-        btnText.textContent = "Opening Telegram...";
-        joinBtn.style.opacity = "0.85";
-
-        const targetUrl = atob(encodedLink);
-
-        let alreadySent = false;
-        try {
-          alreadySent = sessionStorage.getItem(SESSION_KEY) === "1";
-        } catch (err) {}
-
-        if (!alreadySent && typeof fbq === "function") {
-          fbq("track", "Lead", {
-            content_name: "TRADE2WIN Community Join",
-            content_category: "Education"
-          });
-          try {
-            sessionStorage.setItem(SESSION_KEY, "1");
-          } catch (err) {}
-        }
-
-        // Safe delay so Meta Pixel finishes sending before redirect
-        setTimeout(function () {
-          window.location.href = targetUrl;
-        }, 280);
-      });
-
-      // Promo Modal Logic
-      const openPromoBtn = document.getElementById("openPromoBtn");
-      const closePromoBtn = document.getElementById("closePromoBtn");
-      const promoModal = document.getElementById("promoModal");
-
-      openPromoBtn.addEventListener("click", function () {
-        promoModal.classList.add("active");
-      });
-
-      closePromoBtn.addEventListener("click", function () {
-        promoModal.classList.remove("active");
-      });
-
-      promoModal.addEventListener("click", function (e) {
-        if (e.target === promoModal) {
-          promoModal.classList.remove("active");
-        }
-      });
-
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && promoModal.classList.contains("active")) {
-          promoModal.classList.remove("active");
-        }
-      });
-    })();
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
   </script>
+
 </body>
 </html>
